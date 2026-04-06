@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/Finflow.github.io/static/css/main.e6c13ad2.css",
+    "main.js": "/Finflow.github.io/static/js/main.10128c7a.js",
+    "static/js/453.67a402dd.chunk.js": "/Finflow.github.io/static/js/453.67a402dd.chunk.js",
+    "index.html": "/Finflow.github.io/index.html",
+    "main.e6c13ad2.css.map": "/Finflow.github.io/static/css/main.e6c13ad2.css.map",
+    "main.10128c7a.js.map": "/Finflow.github.io/static/js/main.10128c7a.js.map",
+    "453.67a402dd.chunk.js.map": "/Finflow.github.io/static/js/453.67a402dd.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.10128c7a.js"
+  ]
+}
